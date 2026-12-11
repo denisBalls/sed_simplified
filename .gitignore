@@ -1,0 +1,32 @@
+#Объективные файлы
+*.o
+*.obj
+
+#Временный файл
+*.tmp
+
+#Тест
+test_*.txt
+
+#Исполняемые файлы
+sed_simplified
+sed_simplified.exe
+*.exe
+*.out
+
+#Файлы ред. кода
+*~
+*.swp
+
+#Локал IDe и пр редакторы
+.vscode/
+.idea/
+
+#VS
+*.pdb
+x64/
+Debug/
+Release/
+
+#macOS
+.DS_Store
